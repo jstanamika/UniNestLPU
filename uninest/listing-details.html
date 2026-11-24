@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<title>Listing details | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <p style="margin-bottom:12px"><a href="listings.html">&larr; Back to listings</a></p>
+  <div id="detailBox" class="details-layout">
+    <!-- FEATURE 3 (READ) + FEATURE 6 (status badge) | OWNER: Student B -->
+    <section class="card">
+      <div class="details-hero" id="dHero"></div>
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+        <h1 id="dTitle"></h1><span id="dBadge"></span></div>
+      <p class="price" id="dPrice" style="margin-top:6px"></p>
+      <ul class="fact-list">
+        <li><span>Type</span><b id="dType"></b></li>
+        <li><span>Location</span><b id="dLocation"></b></li>
+        <li><span>Distance</span><b id="dDistance"></b></li>
+        <li><span>Suitable for</span><b id="dGender"></b></li>
+        <li><span>Landlord</span><b id="dOwner"></b></li>
+        <li><span>Contact</span><b id="dContact"></b></li>
+      </ul>
+      <h3>About this place</h3><p id="dDesc" style="margin:6px 0 14px"></p>
+      <h3>Amenities</h3><div class="chips" id="dAmenities" style="margin-top:6px"></div>
+    </section>
+    <!-- FEATURE 5: INQUIRY / VISIT REQUEST | OWNER: Student C (added in Part 3) -->
+    <aside class="card" id="inquiryArea"><h2>Interested?</h2><p class="muted">Log in as a student to send an inquiry or request a visit.</p></aside>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/status.js"></script><script src="js/listings.js"></script><script src="js/workflow.js"></script>
+<script>renderNavbar('listings.html'); initListingDetails(); initInquiryBox();</script>
+</body></html>

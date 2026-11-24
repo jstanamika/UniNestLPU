@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<title>UniNest LPU | Rooms, PGs and flats near campus</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <section class="hero">
+    <div>
+      <h1>A room near LPU, found in minutes.</h1>
+      <p class="muted" style="margin-top:12px;max-width:52ch">Search PGs, flats, hostels and rooms near Law Gate, Chaheru and the highway. Landlords list for free and admins keep every listing checked.</p>
+      <form class="hero-search" id="homeSearch" role="search">
+        <input id="homeQ" type="search" placeholder="Try Law Gate or Girls PG" aria-label="Search listings">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+    <div class="stat-grid" id="homeStats" style="margin:0"></div>
+  </section>
+
+  <section>
+    <h2 style="margin-bottom:14px">Newly added</h2>
+    <div class="listing-grid" id="featuredGrid"></div>
+    <p style="margin-top:14px"><a href="listings.html">See all listings</a></p>
+  </section>
+
+  <!-- FEATURE 5: WORKFLOW (shown as steps) | OWNER: Student C -->
+  <section class="section-gap">
+    <h2 style="margin-bottom:14px">How it works</h2>
+    <ol class="steps">
+      <li><b>Landlord lists</b><br><span class="muted">Adds a property. It starts as Pending.</span></li>
+      <li><b>Admin approves</b><br><span class="muted">The listing becomes visible to students.</span></li>
+      <li><b>Student inquires</b><br><span class="muted">Sends a message and a visit date.</span></li>
+      <li><b>Landlord replies</b><br><span class="muted">Accepts or rejects. The student sees the result.</span></li>
+    </ol>
+  </section>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/status.js"></script><script src="js/listings.js"></script><script src="js/workflow.js"></script><script src="js/dashboard.js"></script>
+<script>renderNavbar('index.html'); initHome();</script>
+</body></html>

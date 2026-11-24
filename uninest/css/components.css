@@ -1,0 +1,46 @@
+/* ===== COMPONENTS.CSS | shared | buttons, forms, cards, badges, toast, modal, table ===== */
+.btn{display:inline-block;padding:10px 18px;border:2px solid var(--primary);background:var(--primary);color:var(--on-primary);
+  border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
+.btn-outline{background:transparent;color:var(--primary)}
+.btn-outline:hover{background:var(--surface-2);color:var(--primary)}
+.btn-danger{background:var(--danger);border-color:var(--danger);color:#fff}
+.btn-sm{padding:6px 12px;font-size:.9rem}
+.btn-block{width:100%}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+
+/* forms + validation states */
+.form-group{margin-bottom:14px}
+label{display:block;font-weight:600;margin-bottom:4px;font-size:.95rem}
+input,select,textarea{width:100%;padding:10px 12px;font:inherit;color:var(--text);background:var(--bg);
+  border:2px solid var(--border);border-radius:8px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
+input.is-valid,select.is-valid,textarea.is-valid{border-color:var(--success)}
+input.is-invalid,select.is-invalid,textarea.is-invalid{border-color:var(--danger)}
+.error-msg{color:var(--danger);font-size:.85rem;min-height:1.1em;margin-top:3px}
+.form-note{font-size:.85rem;color:var(--muted)}
+
+/* badges (status colours) */
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.8rem;font-weight:700;border:1px solid currentColor}
+.badge-pending{color:var(--warning)} .badge-approved,.badge-accepted{color:var(--success)}
+.badge-rejected,.badge-cancelled{color:var(--danger)} .badge-booked,.badge-sent{color:var(--info)}
+.badge-rented{color:var(--muted)}
+
+/* avatar */
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;
+  justify-content:center;font-size:2.2rem;font-weight:700;object-fit:cover;margin:0 auto 12px}
+
+/* toast + modal */
+#toastBox{position:fixed;right:16px;bottom:16px;z-index:200;display:flex;flex-direction:column;gap:8px}
+.toast{padding:12px 16px;border-radius:8px;background:var(--surface);color:var(--text);border-left:5px solid var(--info);
+  box-shadow:var(--shadow);min-width:220px;max-width:320px}
+.toast.success{border-color:var(--success)} .toast.error{border-color:var(--danger)}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:300;padding:16px}
+.modal{background:var(--surface);border-radius:var(--radius);padding:22px;max-width:380px;width:100%;box-shadow:var(--shadow)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+
+/* table (scrolls sideways on mobile) */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+th{background:var(--surface-2)}

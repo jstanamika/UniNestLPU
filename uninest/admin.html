@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<title>Admin | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <!-- FEATURE 8: ADMIN CONTROLS | OWNER: Student C -->
+  <h1 style="margin-bottom:14px">Admin controls</h1>
+  <div class="tab-bar" role="tablist">
+    <button class="btn" data-tab="listings" role="tab" aria-selected="true" type="button">Listings</button>
+    <button class="btn btn-outline" data-tab="users" role="tab" aria-selected="false" type="button">Users</button>
+    <button class="btn btn-outline" data-tab="inquiries" role="tab" aria-selected="false" type="button">Inquiries</button>
+    <a class="btn btn-outline" href="dashboard.html">Reports</a>
+  </div>
+  <div class="card">
+    <div id="panel-listings"></div>
+    <div id="panel-users" class="hidden"></div>
+    <div id="panel-inquiries" class="hidden"></div>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/status.js"></script><script src="js/listings.js"></script><script src="js/workflow.js"></script><script src="js/admin.js"></script>
+<script>renderNavbar('admin.html'); initAdmin();</script>
+</body></html>

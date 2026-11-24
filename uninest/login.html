@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css">
+<title>Login | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <div class="auth-wrap">
+    <section class="auth-side">
+      <h1>Find a room near LPU, without the phone calls.</h1>
+      <p class="muted" style="margin-top:10px">Log in to save listings, send inquiries and track every reply in one place.</p>
+      <div class="demo-box">
+        <strong>Demo accounts</strong><br>
+        Admin: admin@lpu.in / Admin@123<br>
+        Landlord: ramesh@gmail.com / Owner@123<br>
+        Student: simran@gmail.com / Student@123
+      </div>
+    </section>
+
+    <!-- FEATURE 1: LOGIN | OWNER: Student A -->
+    <section class="card">
+      <h2>Log in</h2>
+      <form id="loginForm" novalidate style="margin-top:14px">
+        <div class="form-group"><label for="email">Email</label>
+          <input type="email" id="email" autocomplete="username"><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="password">Password</label>
+          <input type="password" id="password" autocomplete="current-password"><div class="error-msg" aria-live="polite"></div></div>
+        <div class="error-msg" id="formError" aria-live="polite"></div>
+        <button class="btn btn-block" type="submit">Log in</button>
+      </form>
+      <p class="form-note" style="margin-top:12px">New here? <a href="register.html">Create an account</a></p>
+    </section>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script>
+<script>renderNavbar('login.html'); initLogin();</script>
+</body></html>

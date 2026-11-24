@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<title>Browse listings | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <div class="page-head"><h1>Find your place near LPU</h1><p class="muted">PGs, flats, hostels and rooms listed by local landlords.</p></div>
+  <div class="listing-layout">
+    <!-- FEATURE 4: SEARCH & FILTER | OWNER: Student B -->
+    <aside class="card filters">
+      <h2>Filters</h2>
+      <form id="filterForm" novalidate>
+        <div class="form-group"><label for="fText">Search</label><input id="fText" type="search" placeholder="Title or area"></div>
+        <div class="form-group"><label for="fType">Type</label>
+          <select id="fType"><option>All</option><option>PG</option><option>Flat</option><option>Hostel</option><option>Room</option></select></div>
+        <div class="form-group"><label for="fLocation">Location</label><select id="fLocation"><option>All</option></select></div>
+        <div class="form-group"><label for="fGender">Gender preference</label>
+          <select id="fGender"><option>All</option><option>Male</option><option>Female</option></select></div>
+        <div class="form-group"><label>Rent per month (₹)</label>
+          <div class="range-row"><input id="fMin" type="number" min="0" placeholder="Min" aria-label="Minimum rent"><input id="fMax" type="number" min="0" placeholder="Max" aria-label="Maximum rent"></div>
+          <div class="error-msg" id="rangeError" aria-live="polite"></div></div>
+        <div class="form-group"><label>Amenities</label><div class="check-row" id="fAmenities"></div></div>
+        <div class="form-group"><label for="fStatus">Availability</label>
+          <select id="fStatus"><option value="All">All</option><option value="Approved">Available</option><option value="Booked">Booked</option><option value="Rented">Rented</option></select></div>
+        <div class="form-group"><label for="fSort">Sort by</label>
+          <select id="fSort"><option value="newest">Newest first</option><option value="low">Rent: low to high</option><option value="high">Rent: high to low</option><option value="near">Nearest to LPU</option></select></div>
+        <button class="btn btn-outline btn-block" id="resetBtn" type="button">Reset filters</button>
+      </form>
+    </aside>
+    <section>
+      <div class="results-bar"><strong id="resultCount" aria-live="polite"></strong></div>
+      <div class="listing-grid" id="listingGrid"></div>
+    </section>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/status.js"></script><script src="js/listings.js"></script><script src="js/search.js"></script>
+<script>renderNavbar('listings.html'); initSearch();</script>
+</body></html>

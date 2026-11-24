@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<title>Add listing | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <!-- FEATURE 3: CRUD (Create / Update / Delete) | OWNER: Student B -->
+  <div class="card">
+    <h1 id="formTitle" style="margin-bottom:14px">Add a new listing</h1>
+    <form id="listingForm" novalidate>
+      <div class="grid-2">
+        <div class="form-group"><label for="lTitle">Title</label><input id="lTitle" type="text" maxlength="60"><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="lType">Type</label>
+          <select id="lType"><option value="">Select type</option><option>PG</option><option>Flat</option><option>Hostel</option><option>Room</option></select><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="lRent">Rent per month (₹)</label><input id="lRent" type="number" min="1"><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="lLocation">Location</label><select id="lLocation"><option value="">Select area</option></select><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="lDistance">Distance from LPU (km)</label><input id="lDistance" type="number" min="0.1" step="0.1"><div class="error-msg" aria-live="polite"></div></div>
+        <div class="form-group"><label for="lGender">Suitable for</label><select id="lGender"><option>Any</option><option>Male</option><option>Female</option></select><div class="error-msg"></div></div>
+        <div class="form-group"><label for="lImage">Icon</label><select id="lImage"></select><div class="error-msg"></div></div>
+        <div class="form-group"><label for="lContact">Contact number</label><input id="lContact" type="tel" maxlength="10"><div class="error-msg" aria-live="polite"></div></div>
+      </div>
+      <div class="form-group"><label>Amenities</label><div class="check-row" id="amenityBox"></div></div>
+      <div class="form-group"><label for="lDesc">Description</label><textarea id="lDesc" rows="4"></textarea><div class="error-msg" aria-live="polite"></div></div>
+      <button class="btn" type="submit" id="saveBtn">Submit for approval</button>
+      <a class="btn btn-outline" href="add-listing.html">Cancel</a>
+    </form>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h2 style="margin-bottom:12px">My listings</h2>
+    <div class="empty" id="myEmpty">You have not added any listings yet.</div>
+    <div class="table-wrap"><table id="myTable">
+      <thead><tr><th>Title</th><th>Type</th><th>Rent</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody id="myListingsBody"></tbody></table></div>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/status.js"></script><script src="js/listings.js"></script>
+<script>renderNavbar('add-listing.html'); initAddListing();</script>
+</body></html>

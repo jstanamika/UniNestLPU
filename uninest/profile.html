@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css">
+<title>My profile | UniNest LPU</title>
+</head><body>
+<div id="navbar"></div>
+<main>
+  <!-- FEATURE 2: PROFILE MANAGEMENT | OWNER: Student A -->
+  <h1 style="margin-bottom:18px">My profile</h1>
+  <div class="profile-layout">
+    <aside class="card" style="text-align:center">
+      <div id="avatarBox"></div>
+      <h3 id="sumName"></h3>
+      <p class="muted" id="sumEmail" style="word-break:break-all"></p>
+      <p style="margin:6px 0 14px"><span class="badge badge-sent" id="sumRole"></span></p>
+      <label class="btn btn-outline btn-sm" for="photoInput" style="display:inline-block;width:auto;cursor:pointer">Upload photo</label>
+      <input type="file" id="photoInput" accept="image/*" class="hidden">
+      <button class="btn btn-sm btn-outline" id="removePhoto" type="button">Remove</button>
+      <p class="form-note" style="margin-top:8px">Max 300 KB</p>
+    </aside>
+
+    <div style="display:grid;gap:20px">
+      <section class="card">
+        <h2>Edit details</h2>
+        <form id="profileForm" novalidate style="margin-top:14px">
+          <div class="grid-2">
+            <div class="form-group"><label for="pName">Full name</label><input id="pName" type="text"><div class="error-msg" aria-live="polite"></div></div>
+            <div class="form-group"><label for="pEmail">Email</label><input id="pEmail" type="email"><div class="error-msg" aria-live="polite"></div></div>
+            <div class="form-group"><label for="pPhone">Mobile number</label><input id="pPhone" type="tel" maxlength="10"><div class="error-msg" aria-live="polite"></div></div>
+            <div class="form-group" id="regRow"><label for="pRegNo">LPU registration number</label><input id="pRegNo" type="text" maxlength="8"><div class="error-msg" aria-live="polite"></div></div>
+          </div>
+          <button class="btn" type="submit">Save changes</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Change password</h2>
+        <form id="passForm" novalidate style="margin-top:14px">
+          <div class="form-group"><label for="curPass">Current password</label><input id="curPass" type="password" autocomplete="current-password"><div class="error-msg" aria-live="polite"></div></div>
+          <div class="grid-2">
+            <div class="form-group"><label for="newPass">New password</label><input id="newPass" type="password" autocomplete="new-password"><div class="error-msg" aria-live="polite"></div></div>
+            <div class="form-group"><label for="confirmPass">Confirm new password</label><input id="confirmPass" type="password" autocomplete="new-password"><div class="error-msg" aria-live="polite"></div></div>
+          </div>
+          <button class="btn" type="submit">Update password</button>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+<footer>UniNest LPU | CSE326 CA3 project</footer>
+<script src="js/storage.js"></script><script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/profile.js"></script>
+<script>renderNavbar('profile.html'); initProfile();</script>
+</body></html>
